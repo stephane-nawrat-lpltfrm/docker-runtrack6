@@ -26,8 +26,16 @@ app.get('/', (req, res) => {
       font-size: 14px; 
       font-weight: 400; 
       letter-spacing: 2px;
-      margin-bottom: 40px;
+      margin-bottom: 15px;
       color: #666;
+    }
+    .intro {
+      color: #888;
+      font-size: 12px;
+      line-height: 1.8;
+      margin-bottom: 40px;
+      border-left: 2px solid #333;
+      padding-left: 15px;
     }
     .section { margin-bottom: 30px; }
     .label { 
@@ -55,6 +63,12 @@ app.get('/', (req, res) => {
 <body>
   <div class="container">
     <h1>RUNTRACK 6 — TECHNICAL DIAGNOSTIC</h1>
+    
+    <div class="intro">
+      Container runtime introspection via Node.js APIs.<br>
+      Production pattern for health checks, observability endpoints, and debugging.<br>
+      Real-time system metrics refresh on each request.
+    </div>
     
     <div class="grid">
       <div class="section">
@@ -124,5 +138,5 @@ app.get('/', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(\`Server running on port \${PORT}\`);
+  console.log('Server running on port ' + PORT);
 });
